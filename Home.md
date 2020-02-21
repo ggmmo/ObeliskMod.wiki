@@ -1,7 +1,7 @@
 Obelisk Mod
 ======
 
-[Getting Started (with IntelliJ)](https://...)
+[Getting Started (with IntelliJ)](https://github.com/intrepid249/ObeliskMod/wiki/Getting-Started-(with-IntelliJ))
 
 [Source control and using GitKraken](https://...) ==UNDER CONSTRUCTION==
 
