@@ -2,6 +2,11 @@ So you've got a Github account, you downloaded GitKraken, but you're still not s
 
 For this reason, branch protection has been enabled for this repository, to prevent errors from happening if two people upload changes to the same file at the same time.
 
+## Workflow
+
+You should **always** perform the following steps in the following order:
+Before starting, "pull" all of the current (if any) changes. After you are finished, "commit" all of your changes, with an appropriate summary message. "Push" all of your commits to the remote branch. Create a pull request for merging your branch into master.
+
 ## Getting Started
 
 After installing GitKraken and going through the setup, you will want to clone the repository. There are a few ways to do this, one being through the URL. From the repository page on Github.com, click the green "Clone or Download" button, and then the little copy symbol beside the URL.
@@ -43,8 +48,3 @@ Next click "push" and wait for the operation to complete. You should get a messa
 Finally, right click the commit that you just made, and select "Start a pull request to Origin from Origin/<yourbranchname>" and you should be met with a panel that shows up on the left hand side. Fill out the appropriate sections, then scroll down and click "Create Pull Request". **Make sure you leave reviewers BLANK**
 
 ![Start Pull Request](https://github.com/ggmmo/ObeliskMod/blob/master/Using%20Git/CreatePullRequest.PNG)
-
-## Workflow
-
-You should **always** perform the following steps in the following order:
-Before starting, "pull" all of the current (if any) changes. After you are finished, "commit" all of your changes, with an appropriate summary message. "Push" all of your commits to the remote branch. Create a pull request for merging your branch into master.
