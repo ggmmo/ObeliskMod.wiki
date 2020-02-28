@@ -20,7 +20,7 @@ While you're currently set up to work in Java, there are a few plugins that can 
 
 ![Application Settings](https://github.com/intrepid249/ObeliskMod/blob/master/Using%20IntelliJ/PluginsStep1.PNG)
 
-You should now see the plugins marketplace. Type "Minecraft" into the search bar, and install the plugin named "Minecraft Development", which adds support for Forge development within the IntelliJ environment, including IntelliSense, auto-correction, and other useful features. Other plugins which are useful, but not crucial are Rainbow Brackets and a JSON parser of your choice. You can also browse for themes if you wish to change the look of your workspace environment.
+You should now see the plugins marketplace. Type "Minecraft" into the search bar, and install the plugin named "Minecraft Development", which adds support for Forge development within the IntelliJ environment, including IntelliSense, auto-correction, and other useful features. There is also a plugin that integrates GitHub and shared coding within IntelliJ, called TeamHub, which you should install and link to your GitHub account. Other plugins which are useful, but not crucial are Rainbow Brackets and a JSON parser of your choice. You can also browse for themes if you wish to change the look of your workspace environment.
 
 ![Plugins](https://github.com/intrepid249/ObeliskMod/blob/master/Using%20IntelliJ/PluginsStep2.PNG "Installing plugins from the marketplace")
 
